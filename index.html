@@ -335,8 +335,11 @@
       document.querySelectorAll('thead tr:last-child th')[col].classList.add(asc ? 'sort-asc' : 'sort-desc');
     }
 
+    const DEFAULT_FROM = '2026-10-28', DEFAULT_TO = '2026-11-02';
     fillTo();
+    if (DEFAULT_TO && SNAPSHOTS[DEFAULT_TO] && dates.indexOf(DEFAULT_TO) > 0) $('toselect').value = DEFAULT_TO;
     fillFrom();
+    if (DEFAULT_FROM && DEFAULT_FROM < $('toselect').value && SNAPSHOTS[DEFAULT_FROM]) $('fromselect').value = DEFAULT_FROM;
     render();
 
   </script>
