@@ -10,18 +10,18 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: #0f1117;
       color: #e2e8f0;
-      padding: 2rem;
+      padding: 1.25rem 1.5rem;
     }
     h1 {
-      font-size: 1.6rem;
+      font-size: 2.1rem;
       font-weight: 700;
       color: #fff;
       margin-bottom: .3rem;
     }
     .subtitle {
-      font-size: .85rem;
+      font-size: 1.05rem;
       color: #64748b;
-      margin-bottom: 1.2rem;
+      margin-bottom: 1rem;
     }
     .controls {
       display: flex;
@@ -30,7 +30,7 @@
       margin-bottom: 1.5rem;
     }
     .controls label {
-      font-size: .82rem;
+      font-size: 1.05rem;
       color: #64748b;
     }
     .controls select {
@@ -38,8 +38,8 @@
       color: #e2e8f0;
       border: 1px solid #2d3a52;
       border-radius: 6px;
-      padding: .4rem .75rem;
-      font-size: .82rem;
+      padding: .45rem .8rem;
+      font-size: 1.05rem;
       cursor: pointer;
       outline: none;
     }
@@ -47,23 +47,23 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: .9rem;
+      font-size: 1.3rem;
     }
     .group-header th {
       background: #151b2b;
       color: #4b5568;
-      font-size: .7rem;
-      padding: .35rem 1rem;
+      font-size: .95rem;
+      padding: .45rem .9rem;
       text-align: center;
     }
     .group-header th.blank { background: #0f1117; }
     thead th {
       background: #1e2535;
       color: #94a3b8;
-      font-size: .75rem;
+      font-size: 1rem;
       text-transform: uppercase;
       letter-spacing: .06em;
-      padding: .65rem 1rem;
+      padding: .75rem .9rem;
       text-align: right;
       white-space: nowrap;
       cursor: pointer;
@@ -72,25 +72,25 @@
     }
     thead th:hover { color: #e2e8f0; }
     thead th.left { text-align: left; }
-    .sort-asc::after  { content: " ▲"; font-size: .65rem; }
-    .sort-desc::after { content: " ▼"; font-size: .65rem; }
+    .sort-asc::after  { content: " ▲"; font-size: .8rem; }
+    .sort-desc::after { content: " ▼"; font-size: .8rem; }
     tbody tr { border-bottom: 1px solid #1a2236; transition: background .1s; }
     tbody tr:hover { background: #1a2236; }
     td {
-      padding: .7rem 1rem;
+      padding: .8rem .9rem;
       text-align: right;
       white-space: nowrap;
     }
-    td.rank { text-align: left; color: #4b5568; font-size: .8rem; width: 2.2rem; padding-right: 0; }
-    td.team { text-align: left; font-weight: 600; color: #f1f5f9; min-width: 160px; }
+    td.rank { text-align: left; color: #4b5568; font-size: 1.05rem; width: 2.4rem; padding-right: 0; }
+    td.team { text-align: left; font-weight: 600; color: #f1f5f9; min-width: 210px; }
     td.sep  { border-left: 2px solid #2d3a52; }
     .na { color: #374151; }
-    .footer { margin-top: 1.25rem; font-size: .72rem; color: #374151; }
+    .footer { margin-top: 1.25rem; font-size: .9rem; color: #4b5568; }
   </style>
 </head>
 <body>
   <h1>Dynasty League</h1>
-  <div class="subtitle">Monday, November 02 2026 · Live scoring ON (includes games in progress)</div>
+  <div class="subtitle">Thursday, November 05 2026 · Live scoring ON (includes games in progress)</div>
 
   <div class="controls">
     <label for="fromselect">Compare from</label>
@@ -103,11 +103,11 @@
     <thead>
       <tr class="group-header">
         <th class="blank" colspan="2"></th>
-        <th id="period-header" colspan="3">Comparison period</th>
-        <th class="sep" colspan="3" id="overall-header">Overall</th>
+        <th colspan="3" id="overall-header">Overall</th>
+        <th class="sep" id="period-header" colspan="3">Comparison period</th>
       </tr>
       <tr>
-        <th class="left" style="width:2.2rem">#</th>
+        <th class="left" style="width:2.4rem">#</th>
         <th class="left" onclick="sort(1)">Team</th>
         <th onclick="sort(2)">GP</th>
         <th onclick="sort(3)">Pts</th>
@@ -122,122 +122,122 @@
     <tr data-name="Prime Numbers">
       <td class="rank"></td>
       <td class="team">Prime Numbers</td>
-      <td class="delta-gp"><span class="na">—</span></td>
+      <td class="overall-gp">63</td>
+      <td class="overall-pts">2,443.55</td>
+      <td class="overall-avg">38.79</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
       <td class="delta-pts"><span class="na">—</span></td>
       <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">54</td>
-      <td class="overall-pts">2,015.10</td>
-      <td class="overall-avg">37.32</td>
     </tr>
     <tr data-name="Tustin Martens">
       <td class="rank"></td>
       <td class="team">Tustin Martens</td>
-      <td class="delta-gp"><span class="na">—</span></td>
+      <td class="overall-gp">64</td>
+      <td class="overall-pts">2,282.70</td>
+      <td class="overall-avg">35.67</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
       <td class="delta-pts"><span class="na">—</span></td>
       <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">56</td>
-      <td class="overall-pts">1,990.35</td>
-      <td class="overall-avg">35.54</td>
     </tr>
     <tr data-name="Konya Steppe Storm">
       <td class="rank"></td>
       <td class="team">Konya Steppe Storm</td>
-      <td class="delta-gp"><span class="na">—</span></td>
+      <td class="overall-gp">78</td>
+      <td class="overall-pts">2,667.95</td>
+      <td class="overall-avg">34.20</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
       <td class="delta-pts"><span class="na">—</span></td>
       <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">70</td>
-      <td class="overall-pts">2,377.55</td>
-      <td class="overall-avg">33.97</td>
-    </tr>
-    <tr data-name="Thrace Canaries">
-      <td class="rank"></td>
-      <td class="team">Thrace Canaries</td>
-      <td class="delta-gp"><span class="na">—</span></td>
-      <td class="delta-pts"><span class="na">—</span></td>
-      <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">53</td>
-      <td class="overall-pts">1,710.85</td>
-      <td class="overall-avg">32.28</td>
     </tr>
     <tr data-name="NuYork Pimps">
       <td class="rank"></td>
       <td class="team">NuYork Pimps</td>
-      <td class="delta-gp"><span class="na">—</span></td>
+      <td class="overall-gp">68</td>
+      <td class="overall-pts">2,194.70</td>
+      <td class="overall-avg">32.27</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
       <td class="delta-pts"><span class="na">—</span></td>
       <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">60</td>
-      <td class="overall-pts">1,933.75</td>
-      <td class="overall-avg">32.23</td>
+    </tr>
+    <tr data-name="Thrace Canaries">
+      <td class="rank"></td>
+      <td class="team">Thrace Canaries</td>
+      <td class="overall-gp">64</td>
+      <td class="overall-pts">2,061.65</td>
+      <td class="overall-avg">32.21</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
+      <td class="delta-pts"><span class="na">—</span></td>
+      <td class="delta-avg"><span class="na">—</span></td>
     </tr>
     <tr data-name="Caddebostan Gents">
       <td class="rank"></td>
       <td class="team">Caddebostan Gents</td>
-      <td class="delta-gp"><span class="na">—</span></td>
+      <td class="overall-gp">74</td>
+      <td class="overall-pts">2,325.95</td>
+      <td class="overall-avg">31.43</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
       <td class="delta-pts"><span class="na">—</span></td>
       <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">65</td>
-      <td class="overall-pts">2,026.20</td>
-      <td class="overall-avg">31.17</td>
     </tr>
     <tr data-name="Arizona UnPaid">
       <td class="rank"></td>
       <td class="team">Arizona UnPaid</td>
-      <td class="delta-gp"><span class="na">—</span></td>
+      <td class="overall-gp">67</td>
+      <td class="overall-pts">2,099.75</td>
+      <td class="overall-avg">31.34</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
       <td class="delta-pts"><span class="na">—</span></td>
       <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">58</td>
-      <td class="overall-pts">1,784.85</td>
-      <td class="overall-avg">30.77</td>
-    </tr>
-    <tr data-name="Le Coq Krakens">
-      <td class="rank"></td>
-      <td class="team">Le Coq Krakens</td>
-      <td class="delta-gp"><span class="na">—</span></td>
-      <td class="delta-pts"><span class="na">—</span></td>
-      <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">57</td>
-      <td class="overall-pts">1,750.85</td>
-      <td class="overall-avg">30.72</td>
     </tr>
     <tr data-name="Artvin 99rs">
       <td class="rank"></td>
       <td class="team">Artvin 99rs</td>
-      <td class="delta-gp"><span class="na">—</span></td>
+      <td class="overall-gp">63</td>
+      <td class="overall-pts">1,936.30</td>
+      <td class="overall-avg">30.73</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
       <td class="delta-pts"><span class="na">—</span></td>
       <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">55</td>
-      <td class="overall-pts">1,676.60</td>
-      <td class="overall-avg">30.48</td>
     </tr>
-    <tr data-name="Diamond Bar Ballers">
+    <tr data-name="Le Coq Krakens">
       <td class="rank"></td>
-      <td class="team">Diamond Bar Ballers</td>
-      <td class="delta-gp"><span class="na">—</span></td>
+      <td class="team">Le Coq Krakens</td>
+      <td class="overall-gp">65</td>
+      <td class="overall-pts">1,960.25</td>
+      <td class="overall-avg">30.16</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
       <td class="delta-pts"><span class="na">—</span></td>
       <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">52</td>
-      <td class="overall-pts">1,479.25</td>
-      <td class="overall-avg">28.45</td>
     </tr>
     <tr data-name="Kadikoy Socialites">
       <td class="rank"></td>
       <td class="team">Kadikoy Socialites</td>
-      <td class="delta-gp"><span class="na">—</span></td>
+      <td class="overall-gp">58</td>
+      <td class="overall-pts">1,644.60</td>
+      <td class="overall-avg">28.36</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
       <td class="delta-pts"><span class="na">—</span></td>
       <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">52</td>
-      <td class="overall-pts">1,454.15</td>
-      <td class="overall-avg">27.96</td>
     </tr>
     <tr data-name="Anaheim CimBomBomers">
       <td class="rank"></td>
       <td class="team">Anaheim CimBomBomers</td>
-      <td class="delta-gp"><span class="na">—</span></td>
+      <td class="overall-gp">65</td>
+      <td class="overall-pts">1,837.15</td>
+      <td class="overall-avg">28.26</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
       <td class="delta-pts"><span class="na">—</span></td>
       <td class="delta-avg"><span class="na">—</span></td>
-      <td class="sep overall-gp">57</td>
-      <td class="overall-pts">1,584.50</td>
-      <td class="overall-avg">27.80</td>
+    </tr>
+    <tr data-name="Diamond Bar Ballers">
+      <td class="rank"></td>
+      <td class="team">Diamond Bar Ballers</td>
+      <td class="overall-gp">59</td>
+      <td class="overall-pts">1,664.30</td>
+      <td class="overall-avg">28.21</td>
+      <td class="sep delta-gp"><span class="na">—</span></td>
+      <td class="delta-pts"><span class="na">—</span></td>
+      <td class="delta-avg"><span class="na">—</span></td>
     </tr>
     </tbody>
   </table>
@@ -247,11 +247,11 @@
   </div>
 
   <script>
-    const SNAPSHOTS = {"2026-10-30": {"Konya Steppe Storm": {"gp": 54, "pts": 1785.6}, "Prime Numbers": {"gp": 43, "pts": 1608.05}, "Caddebostan Gents": {"gp": 50, "pts": 1568.9}, "Tustin Martens": {"gp": 42, "pts": 1518.35}, "NuYork Pimps": {"gp": 45, "pts": 1490.7}, "Le Coq Krakens": {"gp": 46, "pts": 1461.2}, "Arizona UnPaid": {"gp": 44, "pts": 1319.65}, "Anaheim CimBomBomers": {"gp": 45, "pts": 1260.3}, "Thrace Canaries": {"gp": 40, "pts": 1235.45}, "Artvin 99rs": {"gp": 39, "pts": 1155.0}, "Diamond Bar Ballers": {"gp": 39, "pts": 1152.65}, "Kadikoy Socialites": {"gp": 41, "pts": 1145.9}}, "2026-10-28": {"Konya Steppe Storm": {"gp": 48, "pts": 1614.65}, "Prime Numbers": {"gp": 38, "pts": 1458.9}, "Caddebostan Gents": {"gp": 42, "pts": 1274.7}, "NuYork Pimps": {"gp": 38, "pts": 1264.15}, "Tustin Martens": {"gp": 33, "pts": 1224.05}, "Le Coq Krakens": {"gp": 39, "pts": 1218.25}, "Anaheim CimBomBomers": {"gp": 39, "pts": 1101.55}, "Arizona UnPaid": {"gp": 36, "pts": 1075.0}, "Thrace Canaries": {"gp": 33, "pts": 987.2}, "Diamond Bar Ballers": {"gp": 33, "pts": 970.65}, "Artvin 99rs": {"gp": 33, "pts": 969.3}, "Kadikoy Socialites": {"gp": 33, "pts": 957.35}}, "2026-10-20": {"_label": "Start of season", "Konya Steppe Storm": {"gp": 0, "pts": 0.0}, "Prime Numbers": {"gp": 0, "pts": 0.0}, "Tustin Martens": {"gp": 0, "pts": 0.0}, "Caddebostan Gents": {"gp": 0, "pts": 0.0}, "NuYork Pimps": {"gp": 0, "pts": 0.0}, "Le Coq Krakens": {"gp": 0, "pts": 0.0}, "Arizona UnPaid": {"gp": 0, "pts": 0.0}, "Anaheim CimBomBomers": {"gp": 0, "pts": 0.0}, "Artvin 99rs": {"gp": 0, "pts": 0.0}, "Kadikoy Socialites": {"gp": 0, "pts": 0.0}, "Thrace Canaries": {"gp": 0, "pts": 0.0}, "Diamond Bar Ballers": {"gp": 0, "pts": 0.0}}, "2026-11-02": {"Prime Numbers": {"gp": 54, "pts": 2015.1}, "Tustin Martens": {"gp": 56, "pts": 1990.35}, "Konya Steppe Storm": {"gp": 70, "pts": 2377.55}, "Thrace Canaries": {"gp": 53, "pts": 1710.85}, "NuYork Pimps": {"gp": 60, "pts": 1933.75}, "Caddebostan Gents": {"gp": 65, "pts": 2026.2}, "Arizona UnPaid": {"gp": 58, "pts": 1784.85}, "Le Coq Krakens": {"gp": 57, "pts": 1750.85}, "Artvin 99rs": {"gp": 55, "pts": 1676.6}, "Diamond Bar Ballers": {"gp": 52, "pts": 1479.25}, "Kadikoy Socialites": {"gp": 52, "pts": 1454.15}, "Anaheim CimBomBomers": {"gp": 57, "pts": 1584.5}}};
-    const TODAY = '2026-11-02';
+    const SNAPSHOTS = {"2026-11-02": {"Konya Steppe Storm": {"gp": 70, "pts": 2377.55}, "Caddebostan Gents": {"gp": 65, "pts": 2026.2}, "Prime Numbers": {"gp": 54, "pts": 2015.1}, "Tustin Martens": {"gp": 56, "pts": 1990.35}, "NuYork Pimps": {"gp": 60, "pts": 1933.75}, "Arizona UnPaid": {"gp": 58, "pts": 1784.85}, "Le Coq Krakens": {"gp": 57, "pts": 1750.85}, "Thrace Canaries": {"gp": 53, "pts": 1710.85}, "Artvin 99rs": {"gp": 55, "pts": 1676.6}, "Anaheim CimBomBomers": {"gp": 57, "pts": 1584.5}, "Diamond Bar Ballers": {"gp": 52, "pts": 1479.25}, "Kadikoy Socialites": {"gp": 52, "pts": 1454.15}}, "2026-10-30": {"Konya Steppe Storm": {"gp": 54, "pts": 1785.6}, "Prime Numbers": {"gp": 43, "pts": 1608.05}, "Caddebostan Gents": {"gp": 50, "pts": 1568.9}, "Tustin Martens": {"gp": 42, "pts": 1518.35}, "NuYork Pimps": {"gp": 45, "pts": 1490.7}, "Le Coq Krakens": {"gp": 46, "pts": 1461.2}, "Arizona UnPaid": {"gp": 44, "pts": 1319.65}, "Anaheim CimBomBomers": {"gp": 45, "pts": 1260.3}, "Thrace Canaries": {"gp": 40, "pts": 1235.45}, "Artvin 99rs": {"gp": 39, "pts": 1155.0}, "Diamond Bar Ballers": {"gp": 39, "pts": 1152.65}, "Kadikoy Socialites": {"gp": 41, "pts": 1145.9}}, "2026-10-28": {"Konya Steppe Storm": {"gp": 48, "pts": 1614.65}, "Prime Numbers": {"gp": 38, "pts": 1458.9}, "Caddebostan Gents": {"gp": 42, "pts": 1274.7}, "NuYork Pimps": {"gp": 38, "pts": 1264.15}, "Tustin Martens": {"gp": 33, "pts": 1224.05}, "Le Coq Krakens": {"gp": 39, "pts": 1218.25}, "Anaheim CimBomBomers": {"gp": 39, "pts": 1101.55}, "Arizona UnPaid": {"gp": 36, "pts": 1075.0}, "Thrace Canaries": {"gp": 33, "pts": 987.2}, "Diamond Bar Ballers": {"gp": 33, "pts": 970.65}, "Artvin 99rs": {"gp": 33, "pts": 969.3}, "Kadikoy Socialites": {"gp": 33, "pts": 957.35}}, "2026-10-20": {"_label": "Start of season", "Konya Steppe Storm": {"gp": 0, "pts": 0.0}, "Prime Numbers": {"gp": 0, "pts": 0.0}, "Tustin Martens": {"gp": 0, "pts": 0.0}, "Caddebostan Gents": {"gp": 0, "pts": 0.0}, "NuYork Pimps": {"gp": 0, "pts": 0.0}, "Le Coq Krakens": {"gp": 0, "pts": 0.0}, "Arizona UnPaid": {"gp": 0, "pts": 0.0}, "Anaheim CimBomBomers": {"gp": 0, "pts": 0.0}, "Artvin 99rs": {"gp": 0, "pts": 0.0}, "Kadikoy Socialites": {"gp": 0, "pts": 0.0}, "Thrace Canaries": {"gp": 0, "pts": 0.0}, "Diamond Bar Ballers": {"gp": 0, "pts": 0.0}}, "2026-11-05": {"Prime Numbers": {"gp": 63, "pts": 2443.55}, "Tustin Martens": {"gp": 64, "pts": 2282.7}, "Konya Steppe Storm": {"gp": 78, "pts": 2667.95}, "NuYork Pimps": {"gp": 68, "pts": 2194.7}, "Thrace Canaries": {"gp": 64, "pts": 2061.65}, "Caddebostan Gents": {"gp": 74, "pts": 2325.95}, "Arizona UnPaid": {"gp": 67, "pts": 2099.75}, "Artvin 99rs": {"gp": 63, "pts": 1936.3}, "Le Coq Krakens": {"gp": 65, "pts": 1960.25}, "Kadikoy Socialites": {"gp": 58, "pts": 1644.6}, "Anaheim CimBomBomers": {"gp": 65, "pts": 1837.15}, "Diamond Bar Ballers": {"gp": 59, "pts": 1664.3}}};
+    const TODAY = '2026-11-05';
     const $ = id => document.getElementById(id);
     const dates = Object.keys(SNAPSHOTS).sort();
-    let lastCol = 7, lastAsc = false;   // default: overall Avg, highest first
+    let lastCol = 4, lastAsc = false;   // default: overall Avg, highest first
 
     function dayDiff(a, b) { return Math.round((new Date(b + 'T00:00:00') - new Date(a + 'T00:00:00')) / 86400000); }
     function fmtDate(d) { return new Date(d + 'T00:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'}); }
